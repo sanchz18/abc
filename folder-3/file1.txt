@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 master change
+=======
+chane
+change1
+>>>>>>> first
